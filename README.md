@@ -1,37 +1,25 @@
 # Alexey Eliseev
-**AI Solutions Architect & Developer**
 
-Building intelligent digital systems, from concept to production.
+I design and build digital systems for real business needs, from architecture and AI integrations to deployment and ongoing improvement. I work with both public and private projects, using AI-assisted engineering to solve practical problems.
 
-I design and build end-to-end digital solutions, combining AI agents, APIs, MCP servers, web applications and cloud infrastructure. My work spans system architecture, business process automation, integrations, deployment and ongoing improvement.
+## Engineering problems I've investigated
 
-I leverage AI-assisted engineering to turn complex business needs into reliable, maintainable systems.
+**When an MCP connection stops recovering.** While maintaining WHOOP MCP, I investigated reconnection failures in Codex. I compared original and experimental builds in an isolated test environment and documented differences between expired sessions and authentication failures. I shared my findings with the Codex community.
+
+[404 investigation](https://github.com/openai/codex/issues/70258#issuecomment-8231896249) · [401 investigation](https://github.com/openai/codex/issues/70258#issuecomment-8248999901)
+
+**When an analytics report looks complete but isn't.** During an independent audit of WHOOP MCP, we identified incomplete historical data caused by pagination. We corrected the underlying logic, added regression tests and published a release with independently verified artifact provenance.
+
+[WHOOP MCP release v0.7.3](https://github.com/icefreedomes-tech/whoop-mcp/releases/tag/v0.7.3)
 
 ## Selected open-source projects
-A selection of my public work. I also develop private and client projects across AI automation and full-stack applications.
 
 ### ⌚ [WHOOP MCP](https://github.com/icefreedomes-tech/whoop-mcp) &nbsp; [![WHOOP MCP on MCPRush](https://mcprush.com/badge/icefreedomes-tech-whoop-mcp/score.svg)](https://mcprush.com/to/icefreedomes-tech-whoop-mcp?ref=badge)
-An independent, open-source MCP connector for authorized, read-only fitness and recovery analytics.
-
-[Verified release](https://github.com/icefreedomes-tech/whoop-mcp/releases/latest) · [MCPRush listing](https://mcprush.com/icefreedomes-tech/whoop-mcp)
+Authorized, read-only fitness and recovery analytics.
 
 ### 🎨 [Image Studio MCP](https://github.com/icefreedomes-tech/image-studio-mcp)
-An image generation and editing workspace for MCP-compatible agents. Multi-provider integrations are in development.
-
-## My approach
-- Design systems around real business needs.
-- Build modular architectures with clear responsibilities.
-- Verify reliability and privacy through systematic testing.
-- Deliver reproducible releases with verifiable provenance.
-
-## Technologies
-`Python` · `TypeScript` · `Node.js` · `React` · `Docker` · `MCP` · `OAuth` · `GitHub Actions`
-
-## Open source
-I contribute to the MCP ecosystem and share findings from practical integration research, including [Codex connection reliability](https://github.com/openai/codex/issues/70258).
+Image generation and editing workspace for AI agents.
 
 ## Contact
-[alex@eliseev.dev](mailto:alex@eliseev.dev)
 
----
-*Open to technical collaboration and exchanging ideas about AI systems, agents and reliable integrations.*
+[alex@eliseev.dev](mailto:alex@eliseev.dev) · [LinkedIn](https://www.linkedin.com/in/alexey-eliseev-dev)
