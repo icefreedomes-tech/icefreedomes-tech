@@ -2,7 +2,7 @@
 
 I design and build digital systems for real business needs, from architecture and AI integrations to deployment and ongoing improvement. I work with both public and private projects, using AI-assisted engineering to solve practical problems.
 
-## Engineering problems I've investigated
+## Examples of engineering problems I've investigated
 
 **When an MCP connection stops recovering.** While maintaining WHOOP MCP, I investigated reconnection failures in Codex. I compared original and experimental builds in an isolated test environment and documented differences between expired sessions and authentication failures. I shared my findings with the Codex community.
 
