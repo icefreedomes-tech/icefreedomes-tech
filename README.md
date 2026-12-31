@@ -10,7 +10,7 @@ I leverage AI-assisted engineering to turn complex business needs into reliable,
 ## Selected open-source projects
 A selection of my public work. I also develop private and client projects across AI automation and full-stack applications.
 
-### ⌚ [WHOOP MCP](https://github.com/icefreedomes-tech/whoop-mcp)
+### ⌚ [WHOOP MCP](https://github.com/icefreedomes-tech/whoop-mcp) &nbsp; [![WHOOP MCP on MCPRush](https://mcprush.com/badge/icefreedomes-tech-whoop-mcp/score.svg)](https://mcprush.com/to/icefreedomes-tech-whoop-mcp?ref=badge)
 An independent, open-source MCP connector for authorized, read-only fitness and recovery analytics.
 
 [Verified release](https://github.com/icefreedomes-tech/whoop-mcp/releases/latest) · [MCPRush listing](https://mcprush.com/icefreedomes-tech/whoop-mcp)
