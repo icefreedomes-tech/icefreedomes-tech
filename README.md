@@ -30,5 +30,8 @@ An image generation and editing workspace for MCP-compatible agents. Multi-provi
 ## Open source
 I contribute to the MCP ecosystem and share findings from practical integration research, including [Codex connection reliability](https://github.com/openai/codex/issues/70258).
 
+## Contact
+[alex@eliseev.dev](mailto:alex@eliseev.dev)
+
 ---
 *Open to technical collaboration and exchanging ideas about AI systems, agents and reliable integrations.*
