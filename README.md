@@ -4,7 +4,7 @@ I design and build digital systems for real business needs, from architecture an
 
 ## Examples of engineering problems I've investigated
 
-**When an MCP connection stops recovering.** While maintaining WHOOP MCP, I investigated reconnection failures in Codex. I compared original and experimental builds in an isolated test environment and documented differences between expired sessions and authentication failures. I shared my findings with the Codex community.
+**When an MCP connection stops recovering.** While building WHOOP MCP integrations for [ChatGPT](https://chatgpt.com/) and [OpenAI Codex](https://github.com/openai/codex), I investigated reconnection failures, compared experimental builds, validated the proposed fixes in an isolated environment, and shared my findings with the Codex community.
 
 [404 investigation](https://github.com/openai/codex/issues/70258#issuecomment-8231896249) · [401 investigation](https://github.com/openai/codex/issues/70258#issuecomment-8248999901)
 
