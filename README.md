@@ -17,7 +17,7 @@ I design and build digital systems for real business needs, from architecture an
 ### ⌚ [WHOOP MCP](https://github.com/icefreedomes-tech/whoop-mcp) &nbsp; [![WHOOP MCP on MCPRush](https://mcprush.com/badge/icefreedomes-tech-whoop-mcp/score.svg)](https://mcprush.com/to/icefreedomes-tech-whoop-mcp?ref=badge)
 Authorized, read-only fitness and recovery analytics.
 
-### 🎨 [Image Studio MCP](https://github.com/icefreedomes-tech/image-studio-mcp)
+### 🎨 [Image Studio MCP](https://github.com/icefreedomes-tech/image-studio-mcp) &nbsp; [![Image Studio MCP on mcprush](https://mcprush.com/badge/icefreedomes-tech-image-studio-mcp/score.svg)](https://mcprush.com/to/icefreedomes-tech-image-studio-mcp?ref=badge)
 Image generation and editing workspace for AI agents.
 
 ## Contact
