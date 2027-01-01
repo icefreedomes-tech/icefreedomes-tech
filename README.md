@@ -20,6 +20,9 @@ Authorized, read-only fitness and recovery analytics.
 ### 🎨 [Image Studio MCP](https://github.com/icefreedomes-tech/image-studio-mcp) &nbsp; [![Image Studio MCP on mcprush](https://mcprush.com/badge/icefreedomes-tech-image-studio-mcp/score.svg)](https://mcprush.com/to/icefreedomes-tech-image-studio-mcp?ref=badge)
 Image generation and editing workspace for AI agents.
 
+### 🔎 [GitHub Release Evidence Monitor](https://github.com/icefreedomes-tech/github-release-evidence-monitor)
+Local-first release evidence, CI and artifact provenance monitoring.
+
 ## Contact
 
 [alex@eliseev.dev](mailto:alex@eliseev.dev) · [LinkedIn](https://www.linkedin.com/in/alexey-eliseev-dev)
